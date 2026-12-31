@@ -1,127 +1,121 @@
-<div align="center">
+<!-- Signature hero: assets/hero-*.svg -->
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/hero-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Ayman Guesmi, Full-Stack Developer in Casablanca, Morocco. Interfaces people understand, systems that hold up.">
+</picture>
 
-<img width="1584" height="396" alt="bg" src="https://github.com/user-attachments/assets/03a208fc-7a84-4baa-89d8-2cb5ca6bcdbd" />
-
-
-<p>
-  <a href="mailto:aymanguesmi.dev@gmail.com">
-    <img src="https://img.shields.io/badge/📧_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/aymanguesmi/">
-    <img src="https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://ayman-guesmi.vercel.app">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
+<p align="center">
+  <a href="https://ayman-guesmi.vercel.app"><b>Portfolio&nbsp;↗</b></a>
+  &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/aymanguesmi/"><b>LinkedIn&nbsp;↗</b></a>
+  &nbsp;&nbsp;/&nbsp;&nbsp;
+  <a href="mailto:aymanguesmi.dev@gmail.com"><b>Email&nbsp;↗</b></a>
 </p>
 
-</div>
+<br>
 
----
+## `01` Practice
 
-## About Me
+I build web applications from the screen to the schema, and I treat them as one system.
 
-```javascript
-const ayman = {
-    location: "Casablanca, Morocco",
-    role: "Full-Stack Developer",
-    passion: ["Clean Code", "Modern UI/UX", "Scalable Architecture"],
-    currentFocus: "Building innovative web applications",
-    funFact: "See below 👇",
-};
+| Principle | In the work |
+| :-- | :-- |
+| **Start at the problem** | Know who is stuck, and on what, before choosing a tool. |
+| **Design the backend** | Clear boundaries, deliberate data models, predictable APIs. |
+| **Make it obvious** | An interface should not need a manual. |
+| **Write for the next change** | Readable code beats clever code. |
+| **Own the whole cycle** | Scope, design, build, test, ship, maintain. |
+
+<br>
+
+## `02` Capabilities
+
+| Layer | Tools of choice |
+| :-- | :-- |
+| **Frontend** | React · Vue.js · JavaScript · Tailwind CSS · HTML · CSS |
+| **Backend** | PHP · Laravel · Symfony · Node.js · Python |
+| **Data** | MySQL · MongoDB |
+| **Workflow** | Git · GitHub · VS Code · Figma · Postman |
+
+<sub><b>Applied to</b>&nbsp; SaaS platforms · e-commerce · CMS · REST APIs · authentication · AI-powered integrations</sub>
+
+<br>
+
+## `03` Selected work
+
+<!--
+  To add a project, copy one block. When a repository is public, add:
+  · <a href="https://github.com/Ayman-Gu/REPO_NAME">Code ↗</a>
+-->
+
+### Fruity-ShOP
+A mobile marketplace connecting farmers, wholesalers, vendors and customers, with offer negotiation.<br>
+<sub><code>React Native</code> <code>Expo</code> <code>Node.js</code> <code>Express</code> &nbsp;·&nbsp; private project</sub>
+<!-- TODO: repository link, if it becomes public -->
+
+### Movies App
+Movie discovery with real-time data and secure sign-in.<br>
+<sub><code>Next.js</code> <code>Tailwind CSS</code> <code>TMDB API</code> <code>Firebase Auth</code> &nbsp;·&nbsp; <a href="https://movvies-app.netlify.app">Live ↗</a></sub>
+<!-- TODO: repository link -->
+
+### BDN-AGENCY
+A website for email marketing services, managed through an admin panel.<br>
+<sub><code>Livewire</code> &nbsp;·&nbsp; <a href="https://bdnvision.com">Live ↗</a></sub>
+<!-- TODO: complete the stack; repository link -->
+
+### Tactical Tactics
+A client website for strategic insights, inquiries and consultation bookings.<br>
+<sub><a href="https://tacticaltactics.com">Live ↗</a></sub>
+<!-- TODO: add the stack; repository link -->
+
+<sub><a href="https://ayman-guesmi.vercel.app">More on the portfolio ↗</a></sub>
+
+<br>
+
+## `04` Open questions
+
+Themes I keep coming back to.
+
+```text
+~/notes
+├── architecture
+│   └── Where should a boundary go?
+├── ai-integration
+│   └── When does a model beat a rule?
+├── backend
+│   └── What happens when this fails?
+└── modern-apps
+    └── What belongs on the client?
 ```
 
-<div align="center">
-  <img 
-    src="https://github.com/user-attachments/assets/2ec77186-4637-466e-a042-bdb6828ab3eb"
-    width="220"
-    alt="Fun Fact GIF"
-  />
-  <p><i>When the code finally works 😌</i></p>
-</div>
-
----
-
-## 🛠️ Tech Arsenal
-
-<details open>
-<summary><b>⚡ Frontend Technologies</b></summary>
 <br>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## `05` Footprint
 
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayman-Gu/Ayman-Gu/output/trace-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ayman-Gu/Ayman-Gu/output/trace-light.svg" width="100%" alt="Animated trace of Ayman's GitHub contribution graph">
+</picture>
 
-<details open>
-<summary><b>⚙️ Backend & Databases</b></summary>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayman-Gu/Ayman-Gu/output/languages-dark.svg">
+    <img src="https://raw.githubusercontent.com/Ayman-Gu/Ayman-Gu/output/languages-light.svg" width="600" alt="Language distribution across Ayman's public repositories">
+  </picture>
+</p>
+
 <br>
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/footer-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/footer-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <img src="./assets/footer-light.svg" width="100%" alt="Build it so the next change is easy.">
+</picture>
 
-</details>
-
-<details open>
-<summary><b>🧰 Tools & Platforms</b></summary>
-<br>
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobe-illustrator&logoColor=white)
-
-</details>
-
----
-
-## GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayman-Gu&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"/>
-</div>
-
----
-
-## Contribution Graph
-
-<div align="center">
-  <img src="https://github.com/Ayman-Gu/Ayman-Gu/blob/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
-
----
-
-## Random Dev Quote
-
-<div align="center">
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</div>
-
-
----
-
-<div align="center">
-
-### 💬 Let's Build Something Amazing Together!
-
-**Feel free to reach out for collaborations or just a friendly chat!**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
-
-</div>
+<p align="center">
+  Have a product to shape, a system to untangle, or a role to discuss?<br>
+  <a href="mailto:aymanguesmi.dev@gmail.com"><b>aymanguesmi.dev@gmail.com</b></a>
+</p>
